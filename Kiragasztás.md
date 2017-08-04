@@ -1,0 +1,1 @@
+Itt gyűjtjük azokat az információkat, melyeket a matricák kiragasztása során a játékosok gyűjtenek.
